@@ -1,0 +1,16 @@
+{
+  "name": "qingniao-online-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "青鸟慢递 · 县域青少年慢陪伴与危机预警网络（在线演示版服务）",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pdfkit": "^0.15.1"
+  }
+}

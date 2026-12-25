@@ -1,0 +1,29 @@
+# 依赖与构建产物
+node_modules/
+target/
+dist/
+*.class
+*.jar
+
+# 运行时数据与日志（含用户上传照片，涉及隐私，不入库）
+uploads/
+*.log
+
+# 本地开发工具 / IDE 配置
+.trae/
+.vscode/
+.idea/
+.screenshots/
+
+# 大体积交付物与素材（本地留存，不入库）
+提交包/
+推广素材/
+product-brief/
+*.mp4
+*.zip
+
+# 本地文档与离线体验文件（仅保留源代码入库）
+project_proposal.md
+青鸟慢递_社会公益赛道参赛立项书.md
+发帖内容-直接复制.md
+青鸟慢递-交互体验版.html
